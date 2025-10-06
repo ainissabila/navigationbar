@@ -1,0 +1,48 @@
+body {
+background: #f3f8ff;
+font-family: arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.card {
+    background: rgb(207, 236, 255);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba rgba(43, 14, 14, 0.1);
+    max-width: 300px;
+}
+
+.avatar {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+h2 {
+color: #0f309c;
+    margin: 10px 0;
+}
+.title {
+    color: navy;
+    font-weight: bold;
+    margin: 5px 0;
+}
+.description {
+    color: darkblue;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+.social button {
+    background: rgb(179, 69, 91) ;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.social button:hover {
+    background: rgb(108, 108, 170);
+}
